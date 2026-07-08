@@ -1,0 +1,33 @@
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+*.pth
+*.pt
+*.ckpt
+
+# Large generated arrays
+*.npy
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
